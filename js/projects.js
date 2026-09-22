@@ -79,10 +79,10 @@ function createProjectCard(project) {
 
   card.innerHTML = `
     <div class="project-image">
-      <img src="${project.thumbnail || 'https://via.placeholder.com/400x280?text=Project+Image'}"
+      <img src="${project.thumbnail || 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800'}"
            alt="${project.title}"
            loading="lazy"
-           onerror="this.src='https://via.placeholder.com/400x280?text=Project+Image'">
+           onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800'">
       <span class="project-category">${project.category}</span>
       <span class="project-status">
         <i class="fas fa-check-circle"></i> ${project.status}

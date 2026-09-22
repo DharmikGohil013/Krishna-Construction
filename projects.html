@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://yourdomain.com/Q.png">
   <meta property="og:url" content="https://yourdomain.com/projects.html">
 
-  <title>Our Projects | Krishna Construction</title>
+  <title data-i18n="projects_meta_title">Our Projects | Krishna Construction</title>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,7 +44,7 @@
   <button class="back-to-top" id="backToTop" aria-label="Back to top">
     <i class="fas fa-arrow-up"></i>
     <svg class="progress-ring" width="50" height="50">
-      <circle class="progress-ring-circle" stroke="#FFD700" stroke-width="3" fill="transparent" r="22" cx="25" cy="25"/>
+      <circle class="progress-ring-circle" stroke="#D4AF37" stroke-width="3" fill="transparent" r="22" cx="25" cy="25"/>
     </svg>
   </button>
 
@@ -62,21 +62,21 @@
       </div>
 
       <ul class="nav-links">
-        <li><a href="index.html#home">Home</a></li>
-        <li><a href="index.html#about">About</a></li>
-        <li><a href="index.html#services">Services</a></li>
-        <li><a href="index.html#workers">Team</a></li>
-        <li><a href="projects.html" class="active">Projects</a></li>
-        <li><a href="testimonials.html">Testimonials</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-        <li><a href="quote.html" class="nav-cta">Get Quote</a></li>
+        <li><a href="index.html#home" data-i18n="nav_home">Home</a></li>
+        <li><a href="index.html#about" data-i18n="nav_about">About</a></li>
+        <li><a href="index.html#services" data-i18n="nav_services">Services</a></li>
+        <li><a href="index.html#workers" data-i18n="nav_workers">Team</a></li>
+        <li><a href="projects.html" class="active" data-i18n="nav_projects">Projects</a></li>
+        <li><a href="testimonials.html" data-i18n="nav_testimonials">Testimonials</a></li>
+        <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
+        <li><a href="quote.html" class="nav-cta" data-i18n="nav_quote">Get Quote</a></li>
       </ul>
 
       <div class="language-selector">
         <select id="language" aria-label="Select Language">
-          <option value="en">English</option>
-          <option value="gu">ગુજરાતી</option>
-          <option value="hi">हिंदी</option>
+          <option value="en" data-i18n="lang_en">English</option>
+          <option value="gu" data-i18n="lang_gu">ગુજરાતી</option>
+          <option value="hi" data-i18n="lang_hi">हिंदी</option>
         </select>
       </div>
     </div>
@@ -90,12 +90,12 @@
       <div class="header-overlay"></div>
       <div class="container">
         <div class="breadcrumb">
-          <a href="index.html">Home</a>
+          <a href="index.html" data-i18n="nav_home">Home</a>
           <i class="fas fa-chevron-right"></i>
-          <span>Projects</span>
+          <span data-i18n="nav_projects">Projects</span>
         </div>
-        <h1>Our Projects</h1>
-        <p>Explore our portfolio of successful construction projects</p>
+        <h1 data-i18n="projects_page_title">Our Projects</h1>
+        <p data-i18n="projects_page_subtitle">Explore our portfolio of successful construction projects</p>
       </div>
     </section>
 
@@ -107,31 +107,31 @@
         <div class="projects-controls">
           <div class="filter-buttons">
             <button class="filter-btn active" data-filter="all">
-              <i class="fas fa-th"></i> All Projects
+              <i class="fas fa-th"></i> <span data-i18n="filter_all">All Projects</span>
             </button>
             <button class="filter-btn" data-filter="Residential">
-              <i class="fas fa-home"></i> Residential
+              <i class="fas fa-home"></i> <span data-i18n="filter_residential">Residential</span>
             </button>
             <button class="filter-btn" data-filter="Commercial">
-              <i class="fas fa-building"></i> Commercial
+              <i class="fas fa-building"></i> <span data-i18n="filter_commercial">Commercial</span>
             </button>
             <button class="filter-btn" data-filter="Industrial">
-              <i class="fas fa-industry"></i> Industrial
+              <i class="fas fa-industry"></i> <span data-i18n="filter_industrial">Industrial</span>
             </button>
             <button class="filter-btn" data-filter="Renovation">
-              <i class="fas fa-tools"></i> Renovation
+              <i class="fas fa-tools"></i> <span data-i18n="filter_renovation">Renovation</span>
             </button>
           </div>
 
           <div class="search-box">
-            <input type="text" id="projectSearch" placeholder="Search projects..." aria-label="Search projects">
+            <input type="text" id="projectSearch" placeholder="Search projects..." aria-label="Search projects" data-i18n-placeholder="search_projects_placeholder">
             <i class="fas fa-search"></i>
           </div>
         </div>
 
         <!-- Projects Count -->
         <div class="projects-count">
-          Showing <span id="projectCount">0</span> Projects
+          <span data-i18n="projects_showing">Showing</span> <span id="projectCount">0</span> <span data-i18n="nav_projects">Projects</span>
         </div>
 
         <!-- Projects Grid -->
@@ -142,13 +142,13 @@
         <!-- No Results Message -->
         <div class="no-results" id="noResults" style="display: none;">
           <i class="fas fa-folder-open"></i>
-          <h3>No Projects Found</h3>
-          <p>Try adjusting your search or filter criteria</p>
+          <h3 data-i18n="no_results_title">No Projects Found</h3>
+          <p data-i18n="no_results_text">Try adjusting your search or filter criteria</p>
         </div>
 
         <!-- Load More Button -->
         <div class="load-more-container" id="loadMoreContainer" style="display: none;">
-          <button class="cta-button primary" id="loadMoreBtn">
+          <button class="cta-button primary" id="loadMoreBtn" data-i18n="load_more">
             Load More Projects
           </button>
         </div>
@@ -160,11 +160,11 @@
     <section class="cta-banner">
       <div class="container">
         <div class="cta-content">
-          <h2>Have a Project in Mind?</h2>
-          <p>Let's discuss how we can bring your vision to life</p>
+          <h2 data-i18n="projects_cta_title">Have a Project in Mind?</h2>
+          <p data-i18n="projects_cta_text">Let's discuss how we can bring your vision to life</p>
           <div class="cta-buttons">
-            <a href="quote.html" class="cta-button primary large">Get Free Quote</a>
-            <a href="index.html#contact" class="cta-button secondary large">Contact Us</a>
+            <a href="quote.html" class="cta-button primary large" data-i18n="cta_quote">Get Free Quote</a>
+            <a href="index.html#contact" class="cta-button secondary large" data-i18n="cta_contact_us">Contact Us</a>
           </div>
         </div>
       </div>
@@ -178,7 +178,7 @@
       <div class="footer-grid">
         <div class="footer-about">
           <img src="Q.png" alt="Krishna Construction" class="footer-logo">
-          <p>Building excellence since 1995. Your trusted partner for all construction needs in Surat and beyond.</p>
+          <p data-i18n="footer_about">Building excellence since 1995. Your trusted partner for all construction needs in Surat and beyond.</p>
           <div class="footer-social">
             <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
             <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
@@ -188,40 +188,40 @@
         </div>
 
         <div class="footer-links">
-          <h4>Quick Links</h4>
+          <h4 data-i18n="footer_quick_links">Quick Links</h4>
           <ul>
-            <li><a href="index.html#home">Home</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#services">Services</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="index.html#home" data-i18n="nav_home">Home</a></li>
+            <li><a href="index.html#about" data-i18n="nav_about">About</a></li>
+            <li><a href="index.html#services" data-i18n="nav_services">Services</a></li>
+            <li><a href="projects.html" data-i18n="nav_projects">Projects</a></li>
+            <li><a href="testimonials.html" data-i18n="nav_testimonials">Testimonials</a></li>
           </ul>
         </div>
 
         <div class="footer-links">
-          <h4>Services</h4>
+          <h4 data-i18n="footer_services">Services</h4>
           <ul>
-            <li><a href="index.html#services">RCC Work</a></li>
-            <li><a href="index.html#services">Waterproofing</a></li>
-            <li><a href="index.html#services">Tiling</a></li>
-            <li><a href="index.html#services">Plumbing</a></li>
-            <li><a href="index.html#services">Electrical</a></li>
+            <li><a href="index.html#services" data-i18n="service_rcc">RCC Work</a></li>
+            <li><a href="index.html#services" data-i18n="service_waterproofing_title">Waterproofing</a></li>
+            <li><a href="index.html#services" data-i18n="service_tiling_title">Tiling</a></li>
+            <li><a href="index.html#services" data-i18n="service_plumbing_title">Plumbing</a></li>
+            <li><a href="index.html#services" data-i18n="service_electrical_title">Electrical</a></li>
           </ul>
         </div>
 
         <div class="footer-contact">
-          <h4>Contact</h4>
+          <h4 data-i18n="footer_contact">Contact</h4>
           <p><i class="fas fa-phone"></i> <a href="tel:+919979456744">+91 99794 56744</a></p>
           <p><i class="fas fa-envelope"></i> <a href="mailto:dharmikgohil395003@gmail.com">dharmikgohil395003@gmail.com</a></p>
-          <p><i class="fas fa-map-marker-alt"></i> Surat, Gujarat</p>
+          <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="contact_location">Surat, Gujarat, India</span></p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2025 Krishna Construction. All rights reserved.</p>
+        <p>&copy; 2025 Krishna Construction. <span data-i18n="footer_rights">All rights reserved.</span></p>
         <div class="footer-bottom-links">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Service</a>
+          <a href="#" data-i18n="footer_privacy">Privacy Policy</a>
+          <a href="#" data-i18n="footer_terms">Terms of Service</a>
         </div>
       </div>
     </div>

@@ -8,16 +8,18 @@
    =============================================== */
 :root {
   /* Colors */
-  --color-primary: #2F2F2F;
-  --color-primary-dark: #1A1A1A;
-  --color-secondary: #FFD700;
-  --color-accent: #FF4500;
-  --color-success: #4CAF50;
+  --color-primary: #24262B;
+  --color-primary-dark: #14161A;
+  --color-secondary: #D4AF37;
+  --color-accent: #C2410C;
+  --color-success: #16A34A;
   --color-white: #FFFFFF;
-  --color-light: #F5F5F5;
-  --color-light-gray: #E9ECEF;
-  --color-text: #2F2F2F;
+  --color-light: #F8F6F2;
+  --color-light-gray: #E8E4DB;
+  --color-text: #24262B;
   --color-text-light: #666666;
+  --color-border: #E9E5DC;
+  --color-surface-dark: #1D2027;
 
   /* Typography */
   --font-heading: 'Poppins', 'Noto Sans Gujarati', 'Noto Sans Devanagari', sans-serif;
@@ -182,17 +184,19 @@ section {
    5. Navigation
    =============================================== */
 nav {
-  background: linear-gradient(180deg, var(--color-primary-dark), var(--color-primary));
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
   position: sticky;
   top: 0;
   z-index: var(--z-header);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-sm);
   transition: var(--transition-normal);
 }
 
 nav.scrolled {
-  background: rgba(47, 47, 47, 0.98);
+  background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-md);
 }
 
 .nav-container {
@@ -223,7 +227,7 @@ nav.scrolled {
 }
 
 .nav-links li a {
-  color: var(--color-white);
+  color: var(--color-primary);
   font-weight: 500;
   font-size: 1rem;
   padding: var(--space-xs) var(--space-sm);
@@ -249,7 +253,7 @@ nav.scrolled {
 }
 
 .nav-links li a:hover {
-  color: var(--color-secondary);
+  color: var(--color-accent);
 }
 
 .nav-cta {
@@ -268,7 +272,7 @@ nav.scrolled {
 .hamburger {
   display: none;
   font-size: 1.5rem;
-  color: var(--color-white);
+  color: var(--color-primary);
   cursor: pointer;
   padding: var(--space-xs);
   border-radius: var(--radius-sm);
@@ -276,14 +280,14 @@ nav.scrolled {
 }
 
 .hamburger:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.05);
 }
 
 .language-selector select {
-  background: var(--color-secondary);
+  background: var(--color-light);
   color: var(--color-primary);
   padding: var(--space-xs) var(--space-md);
-  border: none;
+  border: 2px solid var(--color-border);
   border-radius: var(--radius-full);
   font-weight: 600;
   cursor: pointer;
@@ -292,7 +296,8 @@ nav.scrolled {
 }
 
 .language-selector select:hover {
-  background: var(--color-accent);
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
   transform: scale(1.05);
   box-shadow: var(--shadow-md);
 }
@@ -348,7 +353,7 @@ nav.scrolled {
 
 .cta-button.secondary {
   background: transparent;
-  color: var(--color-white);
+  color: var(--color-primary);
   border: 2px solid var(--color-secondary);
 }
 
@@ -356,6 +361,16 @@ nav.scrolled {
   background: var(--color-secondary);
   color: var(--color-primary);
   transform: translateY(-3px);
+}
+
+.hero-cta-group .cta-button.secondary {
+  color: var(--color-white);
+  border-color: var(--color-white);
+}
+
+.hero-cta-group .cta-button.secondary:hover {
+  background: var(--color-white);
+  color: var(--color-primary);
 }
 
 .cta-button.tertiary {
@@ -390,7 +405,7 @@ nav.scrolled {
   justify-content: center;
   text-align: center;
   color: var(--color-white);
-  background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(47, 47, 47, 0.85)),
+  background: linear-gradient(135deg, rgba(20, 22, 26, 0.82), rgba(36, 38, 43, 0.72)),
               url('https://images.unsplash.com/photo-1541976590-713941681591?q=80&w=2000') center/cover no-repeat;
   overflow: hidden;
 }
@@ -492,11 +507,87 @@ nav.scrolled {
 }
 
 /* ===============================================
+   7b. Sub-page Header (Projects, Testimonials, etc.)
+   =============================================== */
+.page-header {
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(20, 22, 26, 0.85), rgba(36, 38, 43, 0.78)),
+              url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2000') center/cover no-repeat;
+  color: var(--color-white);
+  text-align: center;
+  margin-top: -70px;
+  padding-top: 140px;
+}
+
+.header-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 0%, rgba(0, 0, 0, 0.25) 100%);
+}
+
+.page-header .container {
+  position: relative;
+  z-index: 10;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  font-size: 0.9375rem;
+  opacity: 0.9;
+}
+
+.breadcrumb a {
+  color: var(--color-white);
+  transition: var(--transition-fast);
+}
+
+.breadcrumb a:hover {
+  color: var(--color-secondary);
+}
+
+.breadcrumb i {
+  font-size: 0.75rem;
+  color: var(--color-secondary);
+}
+
+.page-header h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+  background: linear-gradient(135deg, var(--color-secondary), var(--color-accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.page-header p {
+  font-size: 1.25rem;
+  color: var(--color-light);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    min-height: 280px;
+    padding-top: 120px;
+  }
+}
+
+/* ===============================================
    8. Statistics Section
    =============================================== */
 .stats-section {
-  background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
-  color: var(--color-white);
+  background: var(--color-white);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
   padding: var(--space-2xl) 0;
 }
 
@@ -512,8 +603,15 @@ nav.scrolled {
 }
 
 .stat-item i {
-  font-size: 3rem;
-  color: var(--color-secondary);
+  width: 64px;
+  height: 64px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  color: var(--color-accent);
+  background: var(--color-light);
+  border-radius: 50%;
   margin-bottom: var(--space-sm);
 }
 
@@ -522,7 +620,7 @@ nav.scrolled {
   font-size: 3.5rem;
   font-weight: 900;
   font-family: var(--font-heading);
-  color: var(--color-secondary);
+  color: var(--color-primary);
   line-height: 1;
 }
 
@@ -535,7 +633,7 @@ nav.scrolled {
 .stat-item p {
   font-size: 1.125rem;
   margin-top: var(--space-sm);
-  color: var(--color-light);
+  color: var(--color-text-light);
 }
 
 /* ===============================================
@@ -940,17 +1038,11 @@ nav.scrolled {
    12. Testimonials Section
    =============================================== */
 .testimonials-preview-section {
-  background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
-  color: var(--color-white);
+  background: var(--color-light);
 }
 
 .testimonials-preview-section .section-label {
-  color: var(--color-secondary);
-}
-
-.testimonials-preview-section .section-header h2,
-.testimonials-preview-section .section-header p {
-  color: var(--color-white);
+  color: var(--color-accent);
 }
 
 .testimonials-slider {
@@ -961,16 +1053,16 @@ nav.scrolled {
 }
 
 .testimonial-card {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
+  background: var(--color-white);
   padding: var(--space-xl);
   border-radius: var(--radius-xl);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
   transition: var(--transition-normal);
 }
 
 .testimonial-card:hover {
-  background: rgba(255, 255, 255, 0.15);
+  box-shadow: var(--shadow-lg);
   transform: translateY(-5px);
 }
 
@@ -990,7 +1082,7 @@ nav.scrolled {
   line-height: 1.7;
   margin-bottom: var(--space-md);
   font-style: italic;
-  color: var(--color-light);
+  color: var(--color-text);
 }
 
 .testimonial-author {
@@ -1001,13 +1093,13 @@ nav.scrolled {
 
 .author-info h4 {
   font-size: 1.125rem;
-  color: var(--color-white);
+  color: var(--color-primary);
   margin-bottom: var(--space-xs);
 }
 
 .author-info p {
   font-size: 0.9375rem;
-  color: var(--color-light-gray);
+  color: var(--color-text-light);
   margin: 0;
 }
 
@@ -1196,8 +1288,9 @@ nav.scrolled {
    15. Footer
    =============================================== */
 .site-footer {
-  background: linear-gradient(180deg, var(--color-primary-dark), #000);
-  color: var(--color-light);
+  background: var(--color-light);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text);
   padding: var(--space-3xl) 0 var(--space-lg);
 }
 
@@ -1216,7 +1309,7 @@ nav.scrolled {
 .footer-about p {
   line-height: 1.8;
   margin-bottom: var(--space-md);
-  color: var(--color-light-gray);
+  color: var(--color-text-light);
 }
 
 .footer-social {
@@ -1227,23 +1320,25 @@ nav.scrolled {
 .footer-social a {
   width: 40px;
   height: 40px;
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--color-white);
+  color: var(--color-primary);
   transition: var(--transition-fast);
 }
 
 .footer-social a:hover {
   background: var(--color-secondary);
+  border-color: var(--color-secondary);
   color: var(--color-primary);
   transform: translateY(-3px);
 }
 
 .footer-links h4 {
-  color: var(--color-white);
+  color: var(--color-primary);
   font-size: 1.125rem;
   margin-bottom: var(--space-md);
 }
@@ -1257,17 +1352,17 @@ nav.scrolled {
 }
 
 .footer-links a {
-  color: var(--color-light-gray);
+  color: var(--color-text-light);
   transition: var(--transition-fast);
 }
 
 .footer-links a:hover {
-  color: var(--color-secondary);
+  color: var(--color-accent);
   padding-left: var(--space-xs);
 }
 
 .footer-contact h4 {
-  color: var(--color-white);
+  color: var(--color-primary);
   margin-bottom: var(--space-md);
 }
 
@@ -1276,19 +1371,19 @@ nav.scrolled {
   align-items: center;
   gap: var(--space-sm);
   margin-bottom: var(--space-sm);
-  color: var(--color-light-gray);
+  color: var(--color-text-light);
 }
 
 .footer-contact i {
-  color: var(--color-secondary);
+  color: var(--color-accent);
 }
 
 .footer-contact a:hover {
-  color: var(--color-secondary);
+  color: var(--color-accent);
 }
 
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid var(--color-border);
   padding-top: var(--space-lg);
   display: flex;
   justify-content: space-between;
@@ -1299,7 +1394,7 @@ nav.scrolled {
 
 .footer-bottom p {
   margin: 0;
-  color: var(--color-light-gray);
+  color: var(--color-text-light);
 }
 
 .footer-bottom-links {
@@ -1308,12 +1403,12 @@ nav.scrolled {
 }
 
 .footer-bottom-links a {
-  color: var(--color-light-gray);
+  color: var(--color-text-light);
   font-size: 0.9375rem;
 }
 
 .footer-bottom-links a:hover {
-  color: var(--color-secondary);
+  color: var(--color-accent);
 }
 
 /* ===============================================
@@ -1354,7 +1449,7 @@ nav.scrolled {
   right: 30px;
   width: 50px;
   height: 50px;
-  background: var(--color-primary);
+  background: linear-gradient(135deg, var(--color-secondary), var(--color-accent));
   color: var(--color-white);
   border: none;
   border-radius: 50%;
@@ -1374,9 +1469,8 @@ nav.scrolled {
 }
 
 .back-to-top:hover {
-  background: var(--color-secondary);
-  color: var(--color-primary);
   transform: translateY(-5px);
+  box-shadow: var(--shadow-xl);
 }
 
 .back-to-top i {
@@ -1545,7 +1639,7 @@ nav.scrolled {
     top: 70px;
     left: 0;
     right: 0;
-    background: var(--color-primary-dark);
+    background: var(--color-white);
     flex-direction: column;
     padding: var(--space-lg);
     box-shadow: var(--shadow-xl);
@@ -1564,7 +1658,7 @@ nav.scrolled {
   .nav-links li a {
     display: block;
     padding: var(--space-md);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid var(--color-border);
   }
 
   .hamburger {

@@ -2,73 +2,7 @@
    Krishna Construction - Projects Page Styles
    =============================================== */
 
-/* ===============================================
-   1. Page Header
-   =============================================== */
-.page-header {
-  position: relative;
-  min-height: 400px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(47, 47, 47, 0.85)),
-              url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2000') center/cover no-repeat;
-  color: var(--color-white);
-  text-align: center;
-  margin-top: -70px;
-  padding-top: 140px;
-}
-
-.header-overlay {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at center, transparent 0%, rgba(0, 0, 0, 0.3) 100%);
-}
-
-.page-header .container {
-  position: relative;
-  z-index: 10;
-}
-
-.breadcrumb {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-sm);
-  margin-bottom: var(--space-md);
-  font-size: 0.9375rem;
-  opacity: 0.9;
-}
-
-.breadcrumb a {
-  color: var(--color-white);
-  transition: var(--transition-fast);
-}
-
-.breadcrumb a:hover {
-  color: var(--color-secondary);
-}
-
-.breadcrumb i {
-  font-size: 0.75rem;
-  color: var(--color-secondary);
-}
-
-.page-header h1 {
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  color: var(--color-white);
-  margin-bottom: var(--space-md);
-  background: linear-gradient(135deg, var(--color-secondary), var(--color-accent));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.page-header p {
-  font-size: 1.25rem;
-  color: var(--color-light);
-  margin: 0;
-}
+/* Page header styles now live in css/main.css (shared across pages) */
 
 /* ===============================================
    2. Projects Section

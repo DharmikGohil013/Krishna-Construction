@@ -163,9 +163,43 @@ const translations = {
     footer_rights: "All rights reserved.",
     footer_privacy: "Privacy Policy",
     footer_terms: "Terms of Service",
+    cta_contact_us: "Contact Us",
+    cta_call_2: "+91 98254 31370",
 
     // Loader
-    loader_text: "Building Your Future..."
+    loader_text: "Building Your Future...",
+
+    // Projects Page
+    projects_meta_title: "Our Projects | Krishna Construction",
+    testimonials_meta_title: "Client Testimonials | Krishna Construction",
+    projects_page_title: "Our Projects",
+    projects_page_subtitle: "Explore our portfolio of successful construction projects",
+    filter_all: "All Projects",
+    filter_residential: "Residential",
+    filter_commercial: "Commercial",
+    filter_industrial: "Industrial",
+    filter_renovation: "Renovation",
+    search_projects_placeholder: "Search projects...",
+    projects_showing: "Showing",
+    no_results_title: "No Projects Found",
+    no_results_text: "Try adjusting your search or filter criteria",
+    load_more: "Load More Projects",
+    projects_cta_title: "Have a Project in Mind?",
+    projects_cta_text: "Let's discuss how we can bring your vision to life",
+
+    // Testimonials Page
+    testimonials_page_title: "Client Testimonials",
+    testimonials_page_subtitle: "Hear from our satisfied clients about their experience",
+    stat_avg_rating: "Average Rating",
+    stat_total_reviews: "Total Reviews",
+    stat_recommendation_rate: "Recommendation Rate",
+    featured_reviews_label: "Featured Reviews",
+    all_reviews_title: "All Client Reviews",
+    load_more_reviews: "Load More Reviews",
+    review_cta_title: "Worked With Us?",
+    review_cta_text: "Share your experience and help others make informed decisions",
+    write_review: "Write a Review",
+    testimonials_cta_text: "Join hundreds of satisfied clients who trust Krishna Construction"
   },
 
   gu: {
@@ -255,8 +289,44 @@ const translations = {
     footer_rights: "સર્વાધિકાર સુરક્ષિત.",
     footer_privacy: "ગોપનીયતા નીતિ",
     footer_terms: "સેવાની શરતો",
+    cta_contact_us: "અમારો સંપર્ક કરો",
+    cta_call_2: "+91 98254 31370",
 
-    loader_text: "તમારું ભવિષ્ય બનાવી રહ્યા છીએ..."
+    loader_text: "તમારું ભવિષ્ય બનાવી રહ્યા છીએ...",
+
+    service_rcc: "RCC કામ",
+
+    // Projects Page
+    projects_meta_title: "અમારા પ્રોજેક્ટ્સ | કૃષ્ણા કન્સ્ટ્રક્શન",
+    testimonials_meta_title: "ગ્રાહક પ્રશંસાપત્રો | કૃષ્ણા કન્સ્ટ્રક્શન",
+    projects_page_title: "અમારા પ્રોજેક્ટ્સ",
+    projects_page_subtitle: "સફળ બાંધકામ પ્રોજેક્ટ્સનો અમારો પોર્ટફોલિયો જુઓ",
+    filter_all: "બધા પ્રોજેક્ટ્સ",
+    filter_residential: "રહેણાંક",
+    filter_commercial: "વ્યવસાયિક",
+    filter_industrial: "ઔદ્યોગિક",
+    filter_renovation: "નવીનીકરણ",
+    search_projects_placeholder: "પ્રોજેક્ટ્સ શોધો...",
+    projects_showing: "બતાવી રહ્યા છીએ",
+    no_results_title: "કોઈ પ્રોજેક્ટ મળ્યો નથી",
+    no_results_text: "તમારી શોધ અથવા ફિલ્ટર માપદંડ સમાયોજિત કરવાનો પ્રયાસ કરો",
+    load_more: "વધુ પ્રોજેક્ટ્સ લોડ કરો",
+    projects_cta_title: "તમારા મનમાં કોઈ પ્રોજેક્ટ છે?",
+    projects_cta_text: "ચાલો ચર્ચા કરીએ કે અમે તમારા વિઝનને કેવી રીતે જીવંત બનાવી શકીએ",
+
+    // Testimonials Page
+    testimonials_page_title: "ગ્રાહક પ્રશંસાપત્રો",
+    testimonials_page_subtitle: "અમારા સંતુષ્ટ ગ્રાહકોના અનુભવો સાંભળો",
+    stat_avg_rating: "સરેરાશ રેટિંગ",
+    stat_total_reviews: "કુલ સમીક્ષાઓ",
+    stat_recommendation_rate: "ભલામણ દર",
+    featured_reviews_label: "વિશેષ સમીક્ષાઓ",
+    all_reviews_title: "બધી ગ્રાહક સમીક્ષાઓ",
+    load_more_reviews: "વધુ સમીક્ષાઓ લોડ કરો",
+    review_cta_title: "અમારી સાથે કામ કર્યું છે?",
+    review_cta_text: "તમારો અનુભવ શેર કરો અને અન્યોને જાણકાર નિર્ણય લેવામાં મદદ કરો",
+    write_review: "સમીક્ષા લખો",
+    testimonials_cta_text: "કૃષ્ણા કન્સ્ટ્રક્શન પર વિશ્વાસ કરતા સેંકડો સંતુષ્ટ ગ્રાહકોમાં જોડાઓ"
   },
 
   hi: {
@@ -346,8 +416,44 @@ const translations = {
     footer_rights: "सर्वाधिकार सुरक्षित।",
     footer_privacy: "गोपनीयता नीति",
     footer_terms: "सेवा की शर्तें",
+    cta_contact_us: "हमसे संपर्क करें",
+    cta_call_2: "+91 98254 31370",
 
-    loader_text: "आपका भविष्य बना रहे हैं..."
+    loader_text: "आपका भविष्य बना रहे हैं...",
+
+    service_rcc: "RCC कार्य",
+
+    // Projects Page
+    projects_meta_title: "हमारी परियोजनाएं | कृष्णा कंस्ट्रक्शन",
+    testimonials_meta_title: "ग्राहक प्रशंसापत्र | कृष्णा कंस्ट्रक्शन",
+    projects_page_title: "हमारी परियोजनाएं",
+    projects_page_subtitle: "हमारी सफल निर्माण परियोजनाओं का पोर्टफोलियो देखें",
+    filter_all: "सभी परियोजनाएं",
+    filter_residential: "आवासीय",
+    filter_commercial: "वाणिज्यिक",
+    filter_industrial: "औद्योगिक",
+    filter_renovation: "नवीनीकरण",
+    search_projects_placeholder: "परियोजनाएं खोजें...",
+    projects_showing: "दिखा रहे हैं",
+    no_results_title: "कोई परियोजना नहीं मिली",
+    no_results_text: "अपनी खोज या फ़िल्टर मानदंड समायोजित करने का प्रयास करें",
+    load_more: "और परियोजनाएं लोड करें",
+    projects_cta_title: "क्या आपके मन में कोई प्रोजेक्ट है?",
+    projects_cta_text: "आइए चर्चा करें कि हम आपके विज़न को कैसे साकार कर सकते हैं",
+
+    // Testimonials Page
+    testimonials_page_title: "ग्राहक प्रशंसापत्र",
+    testimonials_page_subtitle: "हमारे संतुष्ट ग्राहकों के अनुभव सुनें",
+    stat_avg_rating: "औसत रेटिंग",
+    stat_total_reviews: "कुल समीक्षाएं",
+    stat_recommendation_rate: "अनुशंसा दर",
+    featured_reviews_label: "विशेष समीक्षाएं",
+    all_reviews_title: "सभी ग्राहक समीक्षाएं",
+    load_more_reviews: "और समीक्षाएं लोड करें",
+    review_cta_title: "हमारे साथ काम किया है?",
+    review_cta_text: "अपना अनुभव साझा करें और दूसरों को सूचित निर्णय लेने में मदद करें",
+    write_review: "समीक्षा लिखें",
+    testimonials_cta_text: "कृष्णा कंस्ट्रक्शन पर भरोसा करने वाले सैकड़ों संतुष्ट ग्राहकों से जुड़ें"
   }
 };
 
@@ -369,7 +475,11 @@ function changeLanguage(lang) {
     }
   });
 
-  document.title = translations[lang].title;
+  const titleElem = document.querySelector('title[data-i18n]');
+  const titleKey = titleElem ? titleElem.getAttribute('data-i18n') : 'title';
+  if (translations[lang] && translations[lang][titleKey]) {
+    document.title = translations[lang][titleKey];
+  }
 
   // Update font based on language
   document.body.style.fontFamily = lang === 'gu' ? "'Noto Sans Gujarati', 'Roboto', sans-serif" :
